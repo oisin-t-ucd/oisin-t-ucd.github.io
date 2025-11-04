@@ -1,5 +1,5 @@
 # [Astro](https://astro.build) GitHub Pages Template
-
+ 
 ## 🤖 Automatic Deployment to GitHub Pages
 
 This minimal Astro project template comes with a [GitHub Action](https://github.com/features/actions) that automatically deploys your site to [GitHub Pages](https://pages.github.com/).
